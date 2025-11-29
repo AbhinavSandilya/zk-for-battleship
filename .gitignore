@@ -1,0 +1,15 @@
+#node
+node_modules
+.env
+yarn-error.log
+
+#hardhat
+cache
+artifacts
+deployments
+
+#zk
+zk/board*
+zk/shot*
+zk/ptau
+zk/zkey
